@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I'm still learning. Click on the "road card" below to see my full profile.
+
+[![roadmap.sh](https://roadmap.sh/card/tall/67753a5f70129741a8827efe?variant=dark)](https://roadmap.sh/u/lukadjo)
+
 <!--
 **samolukadjo/samolukadjo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
